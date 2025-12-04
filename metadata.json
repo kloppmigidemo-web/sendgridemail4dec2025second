@@ -1,0 +1,5 @@
+{
+  "name": "SendGrid Email Sender",
+  "description": "A simple web application to send emails via a form using the SendGrid API, optimized for deployment on Vercel.",
+  "requestFramePermissions": []
+}
